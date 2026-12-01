@@ -2,7 +2,7 @@
 
 Ứng dụng desktop viết bằng **Rust** (`eframe`/`egui`) giúp chuyển đổi video/audio (`.mp4`, `.mkv`, `.mov`, `.mp3`, `.wav`, `.m4a`, `.flac`...) sang phụ đề **`.srt`** chuẩn khớp giờ và dịch đa ngôn ngữ **100% Local Offline**, tự động tương thích mọi phần cứng **CPU / NVIDIA CUDA / AMD & Intel Vulkan**.
 
-- **Bản phát hành siêu nhẹ (Lite Portable)**: chỉ gồm 1 file chạy `whisper-vie.exe` (~10 MB, không mở cửa sổ terminal), **không đóng gói sẵn model AI nặng**. Mở app lên bạn tự chọn và tải đúng model/engine mình muốn.
+- **Bản phát hành siêu nhẹ (Lite Portable)**: chỉ gồm 1 file chạy `whisper-vie.exe` (~6 MB, nén `.zip` ~3 MB, không mở cửa sổ terminal), **không đóng gói sẵn model AI nặng**. Mở app lên bạn tự chọn và tải đúng model/engine mình muốn.
 - **Chạy gọn trong 1 thư mục duy nhất**: không ghi file rác ra `%APPDATA%` hay Registry; mọi cấu hình, engine và model nằm trọn trong thư mục chứa app.
 
 ---
