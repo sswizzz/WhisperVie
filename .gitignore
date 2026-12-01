@@ -1,0 +1,8 @@
+/target/
+/assets/
+/whisper-vie.exe
+*.part
+config.json
+*.wav
+*.tmp
+*.zip
