@@ -85,3 +85,10 @@ WhisperVie/
 ```
 
 Mọi dữ liệu đều nằm gọn trong thư mục `WhisperVie` — khi muốn gỡ bỏ, chỉ cần xóa thư mục này.
+
+
+---
+
+## Giấy phép (License)
+
+Dự án này sử dụng giấy phép [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
