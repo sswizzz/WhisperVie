@@ -85,3 +85,19 @@ WhisperVie/
 ```
 
 Mọi dữ liệu đều nằm gọn trong thư mục `WhisperVie` — khi muốn gỡ bỏ, chỉ cần xóa thư mục này.
+
+
+---
+
+## Giấy phép (License)
+
+Dự án được phát hành theo giấy phép **[PolyForm Noncommercial License 1.0.0](LICENSE)** (`PolyForm-Noncommercial-1.0.0`).
+
+- **Được phép:** Sử dụng, nghiên cứu, sửa đổi và chia sẻ miễn phí cho mục đích cá nhân, học tập, nghiên cứu hoặc phi lợi nhuận.
+- **Không được phép:** Sử dụng cho mục đích thương mại, bán lại, đóng gói kinh doanh, cung cấp dịch vụ thu phí (SaaS) hoặc kiếm tiền dựa trên dự án khi chưa có sự đồng ý bằng văn bản từ tác giả.
+
+```text
+Required Notice: Copyright 2026 SswiZz (https://github.com/sswizzz/WhisperVie)
+```
+
+*Lưu ý: Các thư viện và mô hình AI bên thứ ba đi kèm giữ nguyên giấy phép gốc của từng dự án.*
