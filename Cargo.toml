@@ -1,6 +1,6 @@
 [package]
 name = "whisper-vie"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "AGPL-3.0-only"
 description = "100% local portable Rust desktop app to convert video/audio to multilingual .srt subtitles (CPU / CUDA / Vulkan)"
